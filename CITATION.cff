@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Se usate questi dati, citateli così."
+type: dataset
+title: "Osservatorio della consulenza ISO in Italia 2026 — dati aggregati"
+authors:
+  - name: "NanoIris"
+    website: "https://nanoiris.com"
+    email: "intelligence@nanoiris.com"
+version: "2026.12"
+date-released: 2026-12-08
+doi: "10.5281/zenodo.24979986"
+license: CC-BY-SA-4.0
+url: "https://consulentiiso.it/osservatorio"
+repository: "https://doi.org/10.5281/zenodo.24979986"
+abstract: "Aggregated tables from the 2026 Observatory of ISO consulting in Italy by NanoIris: ISO consulting firms per region compared with ISTAT business and population data, and the price ranges (quartiles, EUR, VAT excluded) paid by Italian public bodies for ISO consulting, certification and maintenance, from ANAC open data (Jan 2023 - Oct 2026). No company or personal names. Data in Italian; licence CC BY-SA 4.0 (contains information from ANAC open data, modified)."
+keywords:
+  - "ISO 9001"
+  - "certificazione ISO"
+  - "consulenza ISO"
+  - "ANAC"
+  - "appalti pubblici"
+  - "ISTAT"
+  - "Italia"
+  - "open data"
+  - "market study"
